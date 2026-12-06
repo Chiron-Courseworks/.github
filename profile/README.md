@@ -11,6 +11,8 @@
 
 We build retrieval-native systems for Artificial Super Intelligence (ASI), prepare data so it can be searched and reused, and write custom software. Accessibility is a design requirement in everything we make, not an add-on.
 
+> **Certified SDVOSB and VOSB.** Chiron Courseworks LLC is certified by the U.S. Small Business Administration as a Service-Disabled Veteran-Owned Small Business (SDVOSB) and a Veteran-Owned Small Business (VOSB). [Verify in SBA's Small Business Search](https://search.certifications.sba.gov/).
+
 ## What we do
 
 <table>
