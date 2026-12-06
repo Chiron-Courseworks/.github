@@ -64,7 +64,7 @@ More projects are added here as they are ready to use.
 
 ## Licensing
 
-Our AGPL projects are free to use under the [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0.html). If AGPL doesn't fit how you want to use them, for example in a closed-source product or service, a commercial license is available. Each project's `COMMERCIAL-LICENSE.md` explains how, or write to [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com).
+Our AGPL projects are free to use under the [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0.html). If AGPL doesn't fit how you want to use them, for example in a closed-source product or service, a commercial license is available. Each project's `COMMERCIAL-LICENSE.md` explains how, or write to [contact@chironcourseworks.com](mailto:contact@chironcourseworks.com). The [licensing page](https://chironcourseworks.com/licensing) summarizes the terms, and our [first blog post](https://chironcourseworks.com/blog/open-source-tools) introduces the tools.
 
 ## Models and datasets
 
